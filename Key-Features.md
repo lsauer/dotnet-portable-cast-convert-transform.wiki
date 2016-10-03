@@ -1,0 +1,11 @@
+
+- Central thread-safe pool of converting functions
+- Data Encapsulation
+- Add converters at runtime or compile-time
+- Consistent exception behavior
+- Optional functions following the "Try" convention of .NET 
+- Instant improvement of source-code readability and maintainability
+- Low overall performance impact
+- Little to no learning curve 
+- Independent, portable library
+- Well tested, small NuGet package
